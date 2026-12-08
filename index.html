@@ -3,161 +3,172 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ルカミー｜GoogleとAI検索での「見つかり方」を整える</title>
-<meta name="description" content="ルカミーは、中小の事業者の「見つかり方」を整えるサービスです。Googleマップ対策とAI検索対策を、数字の報告と一緒に提供します。">
+<title>ルカミー｜AIは、御社を正しく説明できていますか。AI検索対策とAI経営モニタリング</title>
+<meta name="description" content="ルカミーは、ChatGPTやGoogleのAIが会社の情報を誤って答えていないかを調べる無料のAI誤情報チェックと、AI検索対策、AI経営モニタリングを提供します。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
 <header class="hdr">
   <div class="inner hdr-in">
     <a class="logo" href="./" aria-label="ルカミー トップ">lukamee<i>.</i></a>
     <nav class="nav" aria-label="メインメニュー">
-      <a href="map/">ルカミーマップ</a>
-      <a href="ai/">ルカミーAI</a>
-      <a href="shindan/">診断</a>
+      <a href="shindan/">AI誤情報チェック</a>
+      <a href="ai/">AI検索対策</a>
+      <a href="monitoring/">AI経営モニタリング</a>
     </nav>
     <a class="btn btn-s" href="contact/">お問い合わせ</a>
   </div>
 </header>
-
 <main>
-
 <section class="hero">
   <div class="inner hero-in">
-    <div class="hero-tx">
-      <h1>「見つかる」は、<br><em>つくれる。</em></h1>
-      <p class="lead">Googleの検索と地図、そしてAI検索。お客さんが探す2つの場所で、あなたの店や会社が今どう見えているかを数字にして、見つかり方を整えます。</p>
+    <div>
+      <div class="chips"><span>地方の中堅企業向け</span><span>引用元まで調べてレポート</span><span>毎月の数字で報告</span></div>
+      <h1>AIは、御社を<br><em>正しく説明</em>できていますか。</h1>
+      <p class="lead">取引先も、求職者も、お客さんも、会社のことをAIに聞くようになりました。ルカミーは、ChatGPTやGoogleのAIが御社の拠点・事業・料金・採用情報を誤って答えていないかを調べ、その情報がどこから来ているかまでレポートします。</p>
       <div class="btns">
-        <a class="btn" href="contact/">どれから始めるか相談する</a>
-        <a class="btn btn-ghost" href="shindan/">見つかり方診断を見る</a>
+        <a class="btn" href="shindan/">無料のAI誤情報チェックを見る</a>
+        <a class="btn btn-line" href="contact/">相談する</a>
       </div>
     </div>
-    <picture class="hero-pic">
-      <source media="(max-width:820px)" srcset="images/top-hero-discovery-green-2026-11-26-sp.webp" width="1000" height="609">
-      <img class="hero-img" src="images/top-hero-discovery-green-2026-11-26.webp" width="1400" height="1050" alt="スマホを見ながら歩く3人の客と、クリニック・カフェ・事務所の入口で手を挙げて迎える3人の事業者のイラスト">
-    </picture>
+    <div class="ui-wrap">
+      <div class="ui">
+        <div class="ui-top"><i></i><i></i><i></i></div>
+        <div class="ui-body">
+          <div class="q">株式会社〇〇の拠点と営業時間を教えて</div>
+          <div class="a">〇〇は県内で建材の卸売りを行う会社です。
+            <ol>
+              <li><span class="lbl">事業</span><span class="val">建材の卸売り・施工</span></li>
+              <li class="ng"><span class="lbl">拠点</span><span class="val">本社と2営業所</span><em>誤り：現在は3営業所</em></li>
+              <li class="ng"><span class="lbl">営業時間</span><span class="val">9:00〜17:00（土曜休み）</span><em>誤り：土曜も営業</em></li>
+            </ol>
+            <p class="src">引用元：<b>求人サイトの古い掲載</b>、<b>地域の企業紹介ページ（2021年）</b></p>
+          </div>
+        </div>
+      </div>
+      <p class="ui-note">画面はイメージです。会社名と内容は架空の例です。</p>
+    </div>
   </div>
 </section>
 
-<section class="sec">
+<div class="strip">
+  <div class="inner strip-in">
+    <b>調べるAI</b><span style="font-family:var(--jp);font-size:.9rem">ChatGPTやGoogleのAIなど、質問に文章で答えるAI検索</span>
+  </div>
+</div>
+
+<section class="sec" id="why">
   <div class="inner">
-    <h2 class="ttl">お客さんは、2つの場所で探しています。</h2>
-    <div class="places">
-      <div><b>Googleで探す</b><p>検索すると、地図と一緒に近くの候補が並ぶ。評点と口コミの件数を見て選ぶ。</p></div>
-      <div><b>AIに聞く</b><p>ChatGPTなどに「おすすめは」と聞き、挙がった数件から選ぶ。</p></div>
+    <div class="sec-head">
+      <p class="eyebrow">Why now</p>
+      <h2>AIの答えが、会社の第一印象になりつつあります。</h2>
+      <p>AIは公式サイトだけでなく、外のサイトの情報を集めて答えます。古い情報や間違った情報も、そのまま答えに入ることがあります。</p>
     </div>
-    <p class="note">どの場所でも、名前が出てこない店や会社は、選ぶ候補に入りません。ルカミーは、この2つの場所ごとにサービスを用意しています。</p>
+    <div class="grid3">
+      <div class="pcard"><p class="no">01</p><h3>調べる人がAIに聞いている</h3><p>取引先の下調べ、求職者の会社研究、お客さんの比較。検索の前に、AIに聞く人が増えています。</p></div>
+      <div class="pcard"><p class="no">02</p><h3>外のサイトから答えをつくる</h3><p>AIは求人サイト、紹介ページ、口コミなどを引用して答えます。どこが元になっているかは、調べないと分かりません。</p></div>
+      <div class="pcard"><p class="no">03</p><h3>間違いに社内は気づきにくい</h3><p>自社のことをAIに聞く機会は少なく、誤った説明が出ていても気づかれないまま残ります。</p></div>
+    </div>
   </div>
 </section>
 
-<section class="sec tint" id="service">
+<section class="sec soft" id="check">
   <div class="inner">
-    <h2 class="ttl">2つのサービス</h2>
-    <div class="cards">
-      <a class="card" href="map/">
-        <span class="card-img"><img src="images/card-map.webp" width="800" height="800" loading="lazy" alt="地図の上に立つピンと、星の並んだ吹き出しのイラスト"></span>
-        <span class="k">MAP</span>
-        <b>ルカミーマップ</b>
-        <span class="who">口コミの件数が受注を左右する事業者の方へ</span>
-        <span class="tx">Googleの検索と地図での見え方を整えます。口コミを頼む導線づくり、全件への返信、情報の更新を毎月行い、数字で報告します。</span>
-        <span class="more">詳しく見る</span>
-      </a>
-      <a class="card" href="ai/">
-        <span class="card-img"><img src="images/card-ai.webp" width="800" height="800" loading="lazy" alt="スマホでAIに質問し、答えに店が挙がっているイラスト"></span>
-        <span class="k">AI</span>
-        <b>ルカミーAI</b>
-        <span class="who">AIに聞いても名前が出ない事業者の方へ</span>
-        <span class="tx">AI検索に読まれやすいようにサイトを手入れします。AIを日々の仕事に使うための研修と導入の支援も行います。</span>
-        <span class="more">詳しく見る</span>
-      </a>
+    <div class="sec-head">
+      <p class="eyebrow">Free check</p>
+      <h2>無料のAI誤情報チェックで分かること</h2>
+      <p>御社について取引先や求職者が聞きそうな質問をAIに聞き、答えを公式の情報と照らし合わせます。</p>
+    </div>
+    <div class="rep">
+      <div><b>01</b><h3>聞いた質問</h3><p>会社の概要、拠点、料金、採用など、実際に聞かれそうな質問の一覧</p></div>
+      <div><b>02</b><h3>AIの答え</h3><p>AIごとの答えを、そのまま記録したもの</p></div>
+      <div><b>03</b><h3>誤りの箇所</h3><p>公式の情報と食い違っている点と、その中身</p></div>
+      <div><b>04</b><h3>引用元</h3><p>AIが答えの元にしたサイトやページ</p></div>
+      <div><b>05</b><h3>直す順番</h3><p>影響の大きい順に、どこを直すとよいか</p></div>
+    </div>
+    <p style="margin-top:36px"><a class="btn" href="shindan/">AI誤情報チェックを詳しく見る</a></p>
+  </div>
+</section>
+
+<section class="sec" id="service">
+  <div class="inner">
+    <div class="sec-head">
+      <p class="eyebrow">Service</p>
+      <h2>AIに正しく知られる。<br>そのうえで、AIで事業を回す。</h2>
+      <p>まず、AI検索での見え方を整えます。その先では、事業と施策の数字をAIで見張り、改善が回り続ける仕組みをつくります。</p>
+    </div>
+    <div class="two">
+      <div class="svc">
+        <span class="lv">まずはここから</span>
+        <h3>AI検索対策（GEO）</h3>
+        <p>AIが御社を正しく、選ばれやすく説明するように、情報の元を整えます。</p>
+        <ul>
+          <li>誤情報の修正と、引用元になっている外部サイトの整理</li>
+          <li>土台としてのGoogleマップと口コミの整備</li>
+          <li>AIに読まれやすいサイトへの手入れ</li>
+          <li>同じ質問で前後を測り、毎月数字で報告</li>
+        </ul>
+        <a class="more" href="ai/">AI検索対策を見る</a>
+      </div>
+      <div class="svc main">
+        <span class="lv">その先の支援</span>
+        <h3>AI経営モニタリング</h3>
+        <p>事業と施策の数字をAIが見張り、改善案まで出す仕組みをつくります。</p>
+        <ul>
+          <li>売上や集客などの数字を、事業全体から施策ごとまでつなげて自動で集計</li>
+          <li>AIが変化を見つけ、原因の分析と次の一手を提案</li>
+          <li>経営者や担当者の今の見方と、一般的な分析手法を組み合わせて御社専用に設計</li>
+          <li>今の業務の流れに組み込み、社内で回り続ける形にする</li>
+        </ul>
+        <a class="more" href="monitoring/">AI経営モニタリングを見る</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="shindan">
-  <div class="inner split">
-    <img class="split-img" src="images/shindan.webp" width="1200" height="900" loading="lazy" alt="報告書を虫眼鏡で見ている店主のイラスト">
-    <div>
-      <p class="kick">FIRST STEP</p>
-      <h2>まず、今の見え方を<em>数字にする。</em></h2>
-      <p>どれを頼むか決める前に、現状を調べる「見つかり方診断」を用意しています。</p>
-      <ul class="list">
-        <li>Googleマップ、Google検索、AI検索の3つで調べます</li>
-        <li>近くの競合3社と並べて比べます</li>
-        <li>20の質問を3つのAIに聞き、名前が出るかを記録します</li>
-        <li>自分でできることと、頼んだほうがよいことに分けて報告します</li>
-      </ul>
-      <a class="btn btn-ghost" href="shindan/">見つかり方診断を見る</a>
+<section class="sec soft" id="flow">
+  <div class="inner">
+    <div class="sec-head"><p class="eyebrow">Process</p><h2>進め方</h2></div>
+    <div class="steps">
+      <div class="step"><p class="n">STEP 01</p><div class="bar"></div><h3>AI誤情報チェック</h3><p>AIが御社をどう説明しているかを調べ、レポートでお渡しします。無料です。</p></div>
+      <div class="step"><p class="n">STEP 02</p><div class="bar"></div><h3>報告と相談</h3><p>結果をもとに、何から直すかを決めます。合わないと分かった場合はそうお伝えします。</p></div>
+      <div class="step"><p class="n">STEP 03</p><div class="bar"></div><h3>AI検索対策</h3><p>誤りの修正から見え方の改善まで、決めた順に進め、毎月数字で報告します。</p></div>
+      <div class="step"><p class="n">STEP 04</p><div class="bar"></div><h3>AI経営モニタリング</h3><p>ご希望に応じて、事業と施策の数字をAIで見張る仕組みづくりに進みます。</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec tint" id="flow">
+<section class="sec" id="faq">
   <div class="inner narrow">
-    <h2 class="ttl">進め方</h2>
-    <ol class="steps">
-      <li><i>1</i><b>相談</b><span>今の困りごとと、事業の状況を聞きます。どれを頼むか決まっていなくて構いません。</span></li>
-      <li><i>2</i><b>診断か検証</b><span>現状を数字にします。向いていないと分かった場合は、その時点でお伝えします。</span></li>
-      <li><i>3</i><b>毎月の報告</b><span>やったことと数字の変化を報告します。続けるかどうかは、区切りごとに決められます。</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="sec" id="about">
-  <div class="inner split rev">
-    <div>
-      <p class="kick">ABOUT</p>
-      <h2>この領域の<em>専門家が対応します。</em></h2>
-      <p>Googleの検索と地図、AI検索。それぞれの施策を実務で手がけてきた担当者が、相談から調査、毎月の報告まで対応します。窓口だけの営業担当は置いていません。</p>
-    </div>
-    <img class="split-img" src="images/about-specialists.webp" width="1200" height="900" loading="lazy" alt="打ち合わせの机を囲み、ノートパソコンと報告書を見ながら話す3人のイラスト">
-  </div>
-</section>
-
-<section class="sec tint" id="faq">
-  <div class="inner narrow">
-    <h2 class="ttl">よくある質問</h2>
-    <dl class="faq">
-      <dt>値段はいくらですか。</dt>
-      <dd>事業の状況と頼む範囲で変わるため、サイトには載せていません。相談のあとに見積もりをお出しします。</dd>
-      <dt>効果は保証されますか。</dt>
-      <dd>保証しません。来店や問い合わせの数、順位、AI検索での引用は約束できないためです。代わりに、やったことと数字の変化を毎月報告します。</dd>
-      <dt>どれを頼めばよいか分かりません。</dt>
-      <dd>決まっていなくて構いません。相談か見つかり方診断で現状を確かめてから、合うものを一緒に選びます。どれも合わない場合は、そうお伝えします。</dd>
-      <dt>どの業種でも頼めますか。</dt>
-      <dd>業種を問わず相談を受けています。向いていないと分かった場合は、そうお伝えします。</dd>
-    </dl>
+    <div class="sec-head"><p class="eyebrow">FAQ</p><h2>よくある質問</h2></div>
+    <dl class="faq"><div><dt>AI誤情報チェックは本当に無料ですか。</dt><dd>無料です。結果を見て、その先を頼むかどうかを決められます。レポートだけ受け取って終える形でも構いません。</dd></div><div><dt>料金はいくらですか。</dt><dd>事業の状況と頼む範囲で変わるため、サイトには載せていません。相談のあとに見積もりをお出しします。</dd></div><div><dt>効果は保証されますか。</dt><dd>保証しません。AIの答えは外部のサービスが決めるためです。代わりに、やったことと数字の変化を毎月報告します。</dd></div><div><dt>どの地域、どの業種でも頼めますか。</dt><dd>地域と業種を問わず相談を受けています。向いていないと分かった場合は、そうお伝えします。</dd></div></dl>
   </div>
 </section>
 
 <section class="cta">
-  <div class="inner narrow">
-    <h2>どれから始めるか、<br>決まっていなくて構いません。</h2>
-    <p>今の状況を聞いたうえで、合うものがあるかをお答えします。</p>
-    <a class="btn" href="contact/">どれから始めるか相談する</a>
+  <div class="inner cta-in">
+    <div>
+      <h2>まずは、AIが御社を<br>どう説明しているか確かめませんか。</h2>
+      <p>無料のAI誤情報チェックから始められます。</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="shindan/">無料チェックについて見る</a>
+      <a class="btn btn-line" href="contact/">相談する</a>
+    </div>
   </div>
 </section>
 
-</main>
 
+</main>
 <footer class="ftr">
   <div class="inner ftr-in">
-    <span class="logo">lukamee<i>.</i></span>
-    <nav aria-label="フッターメニュー">
-      <a href="map/">ルカミーマップ</a><a href="ai/">ルカミーAI</a><a href="shindan/">診断</a><a href="contact/">お問い合わせ</a>
-    </nav>
+    <span class="logo" style="margin:0">lukamee<i>.</i></span>
+    <nav aria-label="フッターメニュー"><a href="shindan/">AI誤情報チェック</a><a href="ai/">AI検索対策</a><a href="monitoring/">AI経営モニタリング</a><a href="contact/">お問い合わせ</a></nav>
     <small>© ルカミー</small>
   </div>
 </footer>
-
-<div class="dock" aria-label="相談と診断への案内">
-  <a class="btn" href="contact/"><small>決まっていなくても可</small>相談する</a>
-  <a class="btn btn-ghost" href="shindan/"><small>まず現状を知る</small>診断を見る</a>
-</div>
-
 </body>
 </html>
