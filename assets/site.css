@@ -1,7 +1,7 @@
 /* ルカミー サイト共通の見た目。企業向け（白・青・濃紺）2026-12-09 */
 :root{
   --bg:#FFFFFF; --soft:#F4F7FB; --soft2:#EAF0FA; --text:#0F1B33; --muted:#56627A; --line:#DCE3EE;
-  --blue:#1F5EFF; --blue-d:#1747C7; --navy:#0B1630; --green:#86BC25;
+  --blue:#1F5EFF; --blue-d:#1747C7; --navy:#0B1630;
   --jp:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif; --en:'Inter','Helvetica Neue',sans-serif;
 }
 *{box-sizing:border-box}
@@ -27,7 +27,7 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .hdr{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .hdr-in{display:flex;align-items:center;gap:28px;height:68px}
 .logo{font-family:var(--en);font-weight:800;font-size:1.35rem;margin-right:auto;letter-spacing:-.02em}
-.logo i{font-style:normal;color:var(--green)}
+.logo i{font-style:normal;color:var(--blue)}
 .logo small{font-family:var(--jp);font-weight:500;font-size:.7rem;color:var(--muted);margin-left:10px;letter-spacing:.02em}
 .nav{display:flex;gap:26px;font-size:.88rem;font-weight:500}
 .nav a:hover{color:var(--blue)}
