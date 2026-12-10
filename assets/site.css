@@ -207,3 +207,11 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
   .a li.ng em{margin-left:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 推薦回数の見本 */
+.a li .cnt{margin-left:auto;font-family:var(--en);font-weight:800;font-size:1.05rem;color:var(--text)}
+.a li .cnt small{font-family:var(--jp);font-weight:500;font-size:.72rem;color:var(--muted)}
+.a li.bar{background:linear-gradient(90deg,var(--soft2) var(--w),#fff var(--w))}
+.a li.ng .cnt{color:#D93025}
+.a li .lbl+.cnt small{font-size:.76rem}
+.a li .lbl{width:96px}
