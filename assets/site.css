@@ -142,9 +142,7 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .src b{color:var(--text)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .svc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:36px 34px;display:flex;flex-direction:column}
-.svc.main{border-color:var(--navy);box-shadow:0 20px 40px rgba(15,27,51,.08)}
 .svc .lv{display:inline-block;font-size:.74rem;font-weight:700;padding:4px 12px;border-radius:99px;background:var(--soft2);color:var(--blue-d);align-self:flex-start}
-.svc.main .lv{background:var(--navy);color:#fff}
 .svc h3{font-size:1.35rem;margin:16px 0 10px}
 .svc>p{color:var(--muted);font-size:.93rem}
 .svc ul{margin:20px 0 26px;padding:0;list-style:none;display:grid;gap:10px}
