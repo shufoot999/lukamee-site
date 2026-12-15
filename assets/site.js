@@ -1,8 +1,14 @@
-// スクロールに合わせて、各欄の中身をふわっと表示する。動きを減らす設定の端末では何もしない。
+// スクロールに合わせて、各欄の中身をふわっと表示する。動きを減らす設定の端末では、表示の動きも絵の動きも止める。
 (function(){
   var d=document.documentElement;
-  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var els=document.querySelectorAll('main .sec .sec-head,main .sec .grid3>*,.pkg-row,.rep>div,.steps .step,.stairs,.chain,.chain-base,.facts>div,.tbl,.stack .layer,.cycle>div,.faq>div,.book,.two>div,.fit>div');
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still){
+    // 動きを減らす設定では、絵の中の動きも止める
+    Array.prototype.forEach.call(document.querySelectorAll('svg.orb'),function(s){if(s.pauseAnimations)s.pauseAnimations();});
+    return;
+  }
+  if(!('IntersectionObserver' in window))return;
+  var els=document.querySelectorAll('main .sec .sec-head,main .sec .grid3>*,.pkg-row,.rep>div,.steps .step,.stairs,.worry,.feat-head,.feat-box,.facts>div,.tbl,.stack .layer,.cycle>div,.faq>div,.book,.two>div,.fit>div');
   if(!els.length)return;
   d.classList.add('js');
   var io=new IntersectionObserver(function(es){
