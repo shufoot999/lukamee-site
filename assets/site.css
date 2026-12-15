@@ -257,3 +257,6 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .plain ul{margin:8px 0 12px;padding-left:1.4em}
 .plain li{margin:4px 0}
 @media (max-width:860px){.nav{flex-wrap:wrap;white-space:normal;overflow-x:visible;gap:6px 18px}.plain{padding:36px 0 56px}}
+.hero.solo .hero-in{grid-template-columns:1fr}
+.hero.solo h1{font-size:clamp(1.7rem,4.2vw,3rem)}
+.hero.solo .lead{max-width:760px}
