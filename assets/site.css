@@ -283,7 +283,12 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 /* トップ: 抽象的な絵 */
 .orb-wrap{width:100%;max-width:540px;margin-left:auto}
 .orb{display:block;width:100%;height:auto;overflow:visible}
-@media (max-width:860px){.orb-wrap{display:none}}
+@media (max-width:860px){
+  .hero.solo .hero-in{position:relative}
+  .hero.solo .hero-in>div:first-child{position:relative;z-index:1}
+  .orb-wrap{position:absolute;z-index:0;top:-40px;right:-84px;width:min(128%,600px);max-width:none;margin:0;opacity:.24;pointer-events:none}
+  .orb .hv-core{opacity:.3}
+}
 /* 課題 */
 .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
 .worry{background:var(--soft2);border-radius:16px;padding:36px 56px;display:grid;grid-template-columns:280px 1fr;gap:24px 56px;align-items:center}
