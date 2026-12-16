@@ -1,3 +1,11 @@
+// スマホでは、ヒーローの絵を見出しの背景に薄く敷く。説明文に重ならないよう、説明文の位置を測って、その手前で絵を消す。
+(function(){
+  var ow=document.querySelector('.hero.solo .orb-wrap'),ld=document.querySelector('.hero.solo .lead');
+  if(!ow||!ld)return;
+  var cut=function(){ow.style.setProperty('--cut',Math.round(ld.getBoundingClientRect().top-ow.getBoundingClientRect().top)+'px');};
+  cut();addEventListener('resize',cut);addEventListener('load',cut);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(cut);
+})();
 // スクロールに合わせて、各欄の中身をふわっと表示する。動きを減らす設定の端末では、表示の動きも絵の動きも止める。
 (function(){
   var d=document.documentElement;
