@@ -397,7 +397,7 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .ind-num b{font-family:var(--en),var(--jp);font-weight:800;font-size:2rem;line-height:1.2;color:var(--blue);margin-right:2px}
 .ind-num span{color:var(--muted);font-weight:500;margin-left:2px}
 .ind-sub{font-size:.76rem;color:var(--muted)}
-.ind-key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;font-size:.8rem;color:var(--muted)}
+.ind-key{display:flex;flex-wrap:wrap;gap:8px 24px;margin:24px 0 12px;font-size:.8rem;color:var(--muted)}
 .ind-key span{display:inline-flex;align-items:center;gap:8px}
 .found-ex{margin-top:22px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:18px 24px;font-size:.95rem}
 .found-ex+.note{margin-top:16px}
