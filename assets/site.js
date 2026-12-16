@@ -8,7 +8,7 @@
     return;
   }
   if(!('IntersectionObserver' in window))return;
-  var els=document.querySelectorAll('main .sec .sec-head,main .sec .grid3>*,.pkg-row,.rep>div,.steps .step,.stairs,.worry,.shift,.feat-head,.feat-box,.facts>div,.tbl,.stack .layer,.cycle>div,.faq>div,.book,.two>div,.fit>div');
+  var els=document.querySelectorAll('main .sec .sec-head,main .sec .grid3>*,.pkg-row,.rep>div,.steps .step,.stairs,.worry,.shift,.found-top,.inds,.found-ex,.check-img,.smp-list>a,.feat-head,.feat-box,.facts>div,.tbl,.stack .layer,.cycle>div,.faq>div,.book,.two>div,.fit>div');
   if(!els.length)return;
   d.classList.add('js');
   var io=new IntersectionObserver(function(es){
