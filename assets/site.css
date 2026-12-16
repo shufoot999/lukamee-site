@@ -279,7 +279,6 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 @media print{.js .rv,.js .stairs.rv>div{opacity:1;transform:none}}
 @media (max-width:860px){.hero.solo .hero-in{grid-template-columns:1fr}.stairs{gap:6px}.stairs>div{padding:12px 8px 10px}.stairs span{font-size:.78rem}.stairs small{font-size:.68rem}}
 .stairs span{word-break:keep-all;overflow-wrap:anywhere}
-.lead-key{display:block;color:var(--text);font-weight:700;margin-bottom:10px}
 .sec-head .label{color:var(--blue);font-size:.86rem;margin:0 0 10px}
 /* トップ: 抽象的な絵 */
 .orb-wrap{width:100%;max-width:540px;margin-left:auto}
@@ -353,3 +352,9 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
   .pkg-row>div:first-child{position:relative;padding-right:96px;min-height:76px}
   .pkg-ill{position:absolute;right:0;top:-6px;width:88px;margin:0}
 }
+/* 一言定義、フッターの運営者 */
+.hero-def{margin-top:20px;padding-left:14px;border-left:4px solid var(--blue);font-weight:700;font-size:clamp(1.05rem,1.9vw,1.32rem);line-height:1.6;color:var(--text)}
+.hero-def span{display:inline-block}
+.hero.solo .lead{margin-top:18px}
+.ftr-in{align-items:flex-start}
+.ftr-org p{margin-top:10px;line-height:1.7}
