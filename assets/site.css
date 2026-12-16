@@ -18,7 +18,12 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .sec-head p{color:var(--muted);margin-top:14px}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;font-weight:700;font-size:.98rem;padding:15px 26px;border-radius:8px;border:1px solid var(--blue);box-shadow:0 6px 18px rgba(31,94,255,.22)}
 .btn::after{content:"→";font-family:var(--en)}
-.btn:hover{background:var(--blue-d)}
+/* 色が変わるのは、マウスを乗せている間と、押している間だけ。指で触る端末では、離したあとに色が残らないようにする */
+.btn{-webkit-tap-highlight-color:transparent;transition:background-color .12s ease}
+@media (hover:hover){.btn:hover{background:var(--blue-d)}.btn-line:hover{background:var(--soft2)}.cta .btn-line:hover{background:rgba(255,255,255,.14)}}
+.btn:active{background:var(--blue-d)}
+.btn-line:active{background:var(--soft2)}
+.cta .btn-line:active{background:rgba(255,255,255,.14)}
 .btn-line{background:#fff;color:var(--blue);box-shadow:none;border-color:#BFD0F5}
 .btn-s{padding:9px 16px;font-size:.86rem;box-shadow:none}
 .btn-s::after{content:none}
@@ -30,7 +35,9 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .logo i{font-style:normal;color:var(--blue)}
 .logo small{font-family:var(--jp);font-weight:500;font-size:.7rem;color:var(--muted);margin-left:10px;letter-spacing:.02em}
 .nav{display:flex;gap:26px;font-size:.88rem;font-weight:500}
-.nav a:hover{color:var(--blue)}
+@media (hover:hover){.nav a:hover{color:var(--blue)}}
+.nav a:active{color:var(--blue)}
+.menu-btn,.nav-contact{display:none}
 
 /* hero */
 .hero{background:radial-gradient(1200px 500px at 85% 10%,#DCE7FF 0,rgba(220,231,255,0) 60%),linear-gradient(180deg,#F7FAFF 0,#EEF3FB 100%);padding:84px 0 96px;overflow:hidden}
@@ -130,8 +137,32 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
   .nums div:nth-child(2){border-right:0}
   .nums div:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .steps{grid-template-columns:1fr 1fr;gap:28px 0}
-  .hdr-in{flex-wrap:wrap;height:auto;gap:0 16px;padding-top:12px}
-  .nav{order:3;width:100%;gap:20px;overflow-x:auto;white-space:nowrap;padding:10px 0 12px;font-size:.84rem}
+  /* スマホのヘッダーは、ロゴ・お問い合わせ・3本線のボタンの1段だけにする。メニューは3本線を押すと下に開く */
+  .hdr-in{height:56px;gap:10px}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;border-radius:8px;color:var(--text);cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .menu-btn:active{background:var(--soft2)}
+  .menu-btn:focus-visible{outline:3px solid var(--blue-d);outline-offset:-3px}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s ease,background-color .2s ease}
+  .menu-btn span{position:relative}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+  .menu-btn span::before{top:-7px}
+  .menu-btn span::after{top:7px}
+  .hdr.open .menu-btn span{background:transparent}
+  .hdr.open .menu-btn span::before{transform:translateY(7px) rotate(45deg)}
+  .hdr.open .menu-btn span::after{transform:translateY(-7px) rotate(-45deg)}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:0 24px 8px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(11,22,48,.10);font-size:1rem}
+  .hdr.open .nav{display:flex}
+  .hdr.open{background:#fff}
+  .nav a{display:flex;align-items:center;justify-content:space-between;padding:15px 2px;border-top:1px solid var(--line);font-weight:700}
+  .nav a::after{content:"→";font-family:var(--en);color:var(--blue)}
+  .nav a:first-child{border-top:0}
+  /* お問い合わせは、スマホではヘッダーに置かず、メニューの一番下にボタンとして入れる */
+  .hdr-contact{display:none}
+  .nav a.nav-contact{justify-content:center;gap:10px;margin:8px 0 12px;padding:14px 20px;border:1px solid var(--blue);border-radius:8px;background:var(--blue);color:#fff}
+  .nav a.nav-contact::after{color:#fff}
+  .nav a.nav-contact:active{background:var(--blue-d);color:#fff}
+  /* ページ内の移動先は、小見出しがヘッダーのすぐ下に来るようにする */
+  .sec[id]{scroll-margin-top:8px}
   .stat-card{left:10px}
   .cta-in{flex-direction:column;align-items:flex-start}
   .sec{padding:72px 0}
@@ -207,7 +238,7 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
   .a li{flex-wrap:wrap}
   .a li.ng em{margin-left:0}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.menu-btn span,.menu-btn span::before,.menu-btn span::after{transition:none}}
 
 /* 推薦回数の見本 */
 .a li .cnt{margin-left:auto;font-family:var(--en);font-weight:800;font-size:1.05rem;color:var(--text)}
@@ -256,7 +287,7 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .plain .prose h2:first-child{margin-top:32px}
 .plain ul{margin:8px 0 12px;padding-left:1.4em}
 .plain li{margin:4px 0}
-@media (max-width:860px){.nav{flex-wrap:wrap;white-space:normal;overflow-x:visible;gap:6px 18px}.plain{padding:36px 0 56px}}
+@media (max-width:860px){.plain{padding:36px 0 56px}}
 .hero.solo .hero-in{grid-template-columns:1.08fr .92fr;gap:32px}
 .hero.solo h1{font-size:clamp(1.7rem,3.7vw,2.7rem)}
 .label{font-size:.86rem;font-weight:700;color:var(--blue);letter-spacing:.04em;margin-bottom:10px}
@@ -432,3 +463,5 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
   .smp-list{display:flex;overflow-x:auto;gap:14px;scroll-snap-type:x mandatory;padding-bottom:10px;margin-right:-24px;padding-right:24px}
   .smp-list a{flex:0 0 84%;scroll-snap-align:start}
 }
+/* 幅320pxの小さいスマホで、強みの見出しが画面から7pxはみ出していたのを収める */
+@media (max-width:359px){.strength-head h2{font-size:1.05rem}}
