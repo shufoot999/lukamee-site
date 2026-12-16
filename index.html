@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<noscript><style>@media (max-width:860px){.hdr .menu-btn{display:none}.hdr .hdr-in{flex-wrap:wrap;height:auto;padding-top:12px}.hdr .nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;width:100%;order:3;box-shadow:none;border:0;padding:10px 0 12px;gap:6px 18px}.hdr .nav a{padding:0;border:0;font-size:.84rem}.hdr .nav a::after{content:none}.hdr .nav a.nav-contact{margin:0;padding:2px 12px}}</style></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://lukamee.com/#org", "name": "ルカミー", "alternateName": "lukamee", "url": "https://lukamee.com/", "logo": "https://lukamee.com/assets/logo.png", "email": "info@lukamee.com", "foundingDate": "2026-04", "address": {"@type": "PostalAddress", "addressRegion": "東京都", "addressLocality": "目黒区", "addressCountry": "JP"}}, {"@type": "WebSite", "@id": "https://lukamee.com/#site", "url": "https://lukamee.com/", "name": "ルカミー", "inLanguage": "ja", "publisher": {"@id": "https://lukamee.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どうすれば、AIの答えでの順位を上げられますか。", "acceptedAnswer": {"@type": "Answer", "text": "何が効くかは、会社ごとに違います。AI指名調査の結果をもとに、なぜその順番なのかと、どこから直すとよいかを相談の場でお伝えします。ご希望があれば、その先の対策もルカミーが支援します。順位が上がることの約束はできません。相談（30分・オンライン）はこちらから予約できます。"}}, {"@type": "Question", "name": "AI指名調査は本当に無料ですか。", "acceptedAnswer": {"@type": "Answer", "text": "無料です。ルカミーは、調べ方と報告の中身を頼む前に確かめてもらうため、調べる範囲を絞って無料にしています。レポートだけ受け取って終える形でも構いません。"}}, {"@type": "Question", "name": "料金はいくらですか。", "acceptedAnswer": {"@type": "Answer", "text": "事業の状況と頼む範囲で変わるため、サイトには載せていません。相談のあとに見積もりをお出しします。"}}, {"@type": "Question", "name": "効果は保証されますか。", "acceptedAnswer": {"@type": "Answer", "text": "保証しません。AIの答えは外部のサービスが決めるためです。順位が上がることや、受注が増えることの約束もできません。代わりに、やったことと数字の変化を定期的に報告します。AIの種類によっては、訪問がAIからのものかを区別できない場合があります。"}}, {"@type": "Question", "name": "どの地域、どの業種でも頼めますか。", "acceptedAnswer": {"@type": "Answer", "text": "地域と業種を問わず相談を受けています。向いていないと分かった場合は、そうお伝えします。"}}]}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-23XWMZ3KMY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-23XWMZ3KMY');</script>
@@ -31,13 +32,15 @@
 <header class="hdr">
   <div class="inner hdr-in">
     <a class="logo" href="./" aria-label="ルカミー トップ">lukamee<i>.</i></a>
-    <nav class="nav" aria-label="メインメニュー">
+    <nav class="nav" id="nav" aria-label="メインメニュー">
       <a href="shindan/">AI指名調査</a>
       <a href="ai/">AI検索対策</a>
       <a href="ai-support/">AI導入・運用支援</a>
       <a href="about/">ルカミーについて</a>
+      <a class="nav-contact" href="contact/">お問い合わせ</a>
     </nav>
-    <a class="btn btn-s" href="contact/">お問い合わせ</a>
+    <a class="btn btn-s hdr-contact" href="contact/">お問い合わせ</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く"><span></span></button>
   </div>
 </header>
 <main>
