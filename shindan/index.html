@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<noscript><style>@media (max-width:860px){.hdr .menu-btn{display:none}.hdr .hdr-in{flex-wrap:wrap;height:auto;padding-top:12px}.hdr .nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;width:100%;order:3;box-shadow:none;border:0;padding:10px 0 12px;gap:6px 18px}.hdr .nav a{padding:0;border:0;font-size:.84rem}.hdr .nav a::after{content:none}.hdr .nav a.nav-contact{margin:0;padding:2px 12px}}</style></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://lukamee.com/"}, {"@type": "ListItem", "position": 2, "name": "AI指名調査", "item": "https://lukamee.com/shindan/"}]}, {"@type": "Service", "name": "AI指名調査", "description": "AIの答えで会社が何番目に出るかを競合と並べて調べる無料のレポート", "url": "https://lukamee.com/shindan/", "provider": {"@id": "https://lukamee.com/#org"}, "areaServed": "JP"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どうすれば、AIの答えでの順位を上げられますか。", "acceptedAnswer": {"@type": "Answer", "text": "何が効くかは、会社ごとに違います。AI指名調査の結果をもとに、なぜその順番なのかと、どこから直すとよいかを相談の場でお伝えします。ご希望があれば、その先の対策もルカミーが支援します。順位が上がることの約束はできません。相談（30分・オンライン）はこちらから予約できます。"}}, {"@type": "Question", "name": "なぜ無料なのですか。", "acceptedAnswer": {"@type": "Answer", "text": "ルカミーの調べ方と報告の中身を、頼む前に確かめてもらうためです。ルカミーは調べる範囲を絞ることで無料にしています。レポートだけ受け取って終える形でも構いません。"}}, {"@type": "Question", "name": "比べる競合は、どう選びますか。", "acceptedAnswer": {"@type": "Answer", "text": "同じ地域の同じ業種で、AIの答えに名前が挙がった会社を中心に選びます。比べたい会社がある場合は、申し込みのときに教えてください。"}}, {"@type": "Question", "name": "AI指名調査を受ければ、順位は上がりますか。", "acceptedAnswer": {"@type": "Answer", "text": "AI指名調査は今の状態を調べるものです。そのあとの施策についても、名前が挙がることは約束できません。AIの答えは外部のサービスが決めるためです。"}}, {"@type": "Question", "name": "なぜ10回聞くのですか。", "acceptedAnswer": {"@type": "Answer", "text": "AIの答えは、同じ質問でも聞くたびに変わるためです。1回だけでは偶然に左右されるので、10回聞いて回数で比べます。レポートには調べた日付と質問文を残し、あとで同じ条件で比べられるようにします。"}}, {"@type": "Question", "name": "社内の資料や数字を渡す必要はありますか。", "acceptedAnswer": {"@type": "Answer", "text": "ありません。公開されている情報だけで調べます。"}}]}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-23XWMZ3KMY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-23XWMZ3KMY');</script>
@@ -31,13 +32,15 @@
 <header class="hdr">
   <div class="inner hdr-in">
     <a class="logo" href="../" aria-label="ルカミー トップ">lukamee<i>.</i></a>
-    <nav class="nav" aria-label="メインメニュー">
+    <nav class="nav" id="nav" aria-label="メインメニュー">
       <a href="../shindan/">AI指名調査</a>
       <a href="../ai/">AI検索対策</a>
       <a href="../ai-support/">AI導入・運用支援</a>
       <a href="../about/">ルカミーについて</a>
+      <a class="nav-contact" href="../contact/">お問い合わせ</a>
     </nav>
-    <a class="btn btn-s" href="../contact/">お問い合わせ</a>
+    <a class="btn btn-s hdr-contact" href="../contact/">お問い合わせ</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く"><span></span></button>
   </div>
 </header>
 <main>
