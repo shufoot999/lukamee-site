@@ -1,7 +1,13 @@
 // スマホのヘッダー。3本線のボタンを押すとメニューが開き、もう一度押す・項目を選ぶ・外側を押す・Escキーで閉じる。
 (function(){
   var h=document.querySelector('.hdr');if(!h)return;
-  var b=h.querySelector('.menu-btn'),n=h.querySelector('.nav');if(!b||!n)return;
+  var b=h.querySelector('.menu-btn'),n=h.querySelector('.nav');if(!n)return;
+  if(!b){
+    // 3本線のボタンがまだ入っていないページでも、メニューを開けるようにここで作る
+    b=document.createElement('button');b.className='menu-btn';b.type='button';
+    b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','メニューを開く');
+    b.appendChild(document.createElement('span'));n.parentNode.appendChild(b);
+  }
   var set=function(o){
     h.classList.toggle('open',o);
     b.setAttribute('aria-expanded',o?'true':'false');
