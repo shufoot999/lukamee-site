@@ -518,3 +518,6 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
   .grid2{grid-template-columns:1fr}
   .sub-h{margin:40px 0 16px}
 }
+/* 見出しのすぐ下に数字の変化を置くとき（AI検索対策のページ） */
+.shift.shift-top{margin:0 0 48px;padding:0}
+@media (max-width:860px){.shift.shift-top{margin:0 0 36px;padding:0}}
