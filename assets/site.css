@@ -513,7 +513,6 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 @media (max-width:860px){
   .lad{grid-template-columns:1fr;gap:8px;align-items:stretch}
   .lad>div{min-height:0 !important;border-radius:12px;padding:14px 16px}
-  .lad>div:nth-child(2){margin-left:4%}.lad>div:nth-child(3){margin-left:8%}.lad>div:nth-child(4){margin-left:12%}.lad>div:nth-child(5){margin-left:16%}
   .lad-base{grid-template-columns:1fr;gap:2px;border-top:0;padding-top:14px}
   .grid2{grid-template-columns:1fr}
   .sub-h{margin:40px 0 16px}
