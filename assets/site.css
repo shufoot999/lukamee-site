@@ -493,3 +493,28 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 @media (max-width:600px){.dtbl{min-width:0;font-size:.8rem}.dtbl th,.dtbl td{padding:10px 6px}.dtbl thead th{white-space:normal;font-size:.7rem}}
 /* 幅320pxの小さいスマホで、強みの見出しが画面から7pxはみ出していたのを収める */
 @media (max-width:359px){.strength-head h2{font-size:1.05rem}}
+/* AI検索対策のページ: 成果の5つの段、2列のカード 2026-12-19 */
+.lad{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end}
+.lad>div{border-radius:12px 12px 0 0;padding:18px 16px 16px;display:flex;flex-direction:column;gap:4px;line-height:1.5}
+.lad>div:nth-child(1){min-height:132px;background:#E6EEFF}
+.lad>div:nth-child(2){min-height:164px;background:#CBDBFF}
+.lad>div:nth-child(3){min-height:196px;background:#A9C2FF}
+.lad>div:nth-child(4){min-height:228px;background:#6F97FF}
+.lad>div:nth-child(5){min-height:260px;background:var(--blue);color:#fff}
+.lad b{font-family:var(--en);font-weight:800;font-size:.8rem;opacity:.75}
+.lad span{font-weight:700;font-size:1.02rem}
+.lad span i{font-style:normal;display:inline-block}
+.lad small{font-size:.8rem;line-height:1.6;opacity:.9}
+.lad-base{display:grid;grid-template-columns:3fr 2fr;gap:10px;border-top:2px solid var(--text);padding-top:8px;font-size:.8rem;font-weight:700;color:var(--muted)}
+.lad-base span:last-child{color:var(--blue-d)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid2 .pcard h3{margin-top:0}
+.sub-h{font-size:1.15rem;margin:56px 0 20px}
+@media (max-width:860px){
+  .lad{grid-template-columns:1fr;gap:8px;align-items:stretch}
+  .lad>div{min-height:0 !important;border-radius:12px;padding:14px 16px}
+  .lad>div:nth-child(2){margin-left:4%}.lad>div:nth-child(3){margin-left:8%}.lad>div:nth-child(4){margin-left:12%}.lad>div:nth-child(5){margin-left:16%}
+  .lad-base{grid-template-columns:1fr;gap:2px;border-top:0;padding-top:14px}
+  .grid2{grid-template-columns:1fr}
+  .sub-h{margin:40px 0 16px}
+}
