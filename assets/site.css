@@ -542,4 +542,4 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .ap-done{outline:0}
 .ap-done h3{font-size:1.2rem;margin-bottom:8px}
 .ap-done b{overflow-wrap:anywhere}
-@media (max-width:860px){.ap{padding:24px 20px;border-radius:16px}.ap-say{gap:16px;margin-bottom:20px}.ap-say img{width:68px;height:68px}.ap-say>div{padding:13px 14px}.ap-say h2{font-size:1.02rem}.ap-done h3{font-size:1.05rem}}
+@media (max-width:860px){.ap{padding:24px 20px;border-radius:16px}.ap-say{gap:16px;margin-bottom:20px}.ap-say img{width:68px;height:68px}.ap-say>div{padding:13px 14px}.ap-say h2{font-size:1.02rem}.ap-done h3{font-size:1.05rem}.ap-form label small{display:block;margin-left:0}}
