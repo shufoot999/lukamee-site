@@ -535,6 +535,7 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 .ap-form input:focus,.ap-form textarea:focus{outline:3px solid rgba(31,94,255,.25);border-color:var(--blue)}
 .ap-form [aria-invalid=true]{border-color:#D93025}
 .ap-err{color:#B3261E;font-size:.86rem;font-weight:700;margin-top:6px}
+.ap-hint{font-size:.86rem;color:var(--muted);margin-top:8px}
 .ap-form .btn{width:100%;justify-content:center;font:inherit;font-weight:700;font-size:1.1rem;padding:17px 26px;border-radius:12px;margin-top:28px;cursor:pointer}
 .ap-form .btn[disabled]{opacity:.6;cursor:default}
 .ap-foot{font-size:.84rem;color:var(--muted);margin-top:14px}
