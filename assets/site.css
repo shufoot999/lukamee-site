@@ -520,3 +520,27 @@ h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:.01em}
 /* 見出しのすぐ下に数字の変化を置くとき（AI検索対策のページ） */
 .shift.shift-top{margin:0 0 48px;padding:0}
 @media (max-width:860px){.shift.shift-top{margin:0 0 36px;padding:0}}
+/* AI指名調査の申し込みフォーム */
+.ap{background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px 48px 36px;box-shadow:0 20px 44px rgba(15,27,51,.08)}
+.ap-say{display:flex;align-items:center;gap:22px;margin-bottom:28px}
+.ap-say img{width:104px;height:104px;border-radius:50%;flex:none}
+.ap-say>div{position:relative;background:var(--soft2);border-radius:16px;padding:18px 24px}
+.ap-say>div::before{content:"";position:absolute;left:-10px;top:50%;margin-top:-9px;border:9px solid transparent;border-left:0;border-right:11px solid var(--soft2)}
+.ap-say h2{font-size:1.3rem;line-height:1.6}
+.ap-form label{display:block;font-weight:700;margin:22px 0 8px}
+.ap-form label small{font-weight:500;font-size:.8rem;color:var(--muted);margin-left:10px;display:inline-block}
+.ap-form input:not([type=hidden]),.ap-form textarea{display:block;width:100%;font:inherit;color:var(--text);background:#fff;border:2px solid #C3CFE6;border-radius:12px;padding:13px 16px}
+.ap-form textarea{resize:vertical;line-height:1.6}
+.ap-form ::placeholder{color:#6B778E;opacity:1}
+.ap-form input:focus,.ap-form textarea:focus{outline:3px solid rgba(31,94,255,.25);border-color:var(--blue)}
+.ap-form [aria-invalid=true]{border-color:#D93025}
+.ap-err{color:#B3261E;font-size:.86rem;font-weight:700;margin-top:6px}
+.ap-hint{font-size:.86rem;color:var(--muted);margin-top:8px}
+.ap-form .btn{width:100%;justify-content:center;font:inherit;font-weight:700;font-size:1.1rem;padding:17px 26px;border-radius:12px;margin-top:28px;cursor:pointer}
+.ap-form .btn[disabled]{opacity:.6;cursor:default}
+.ap-foot{font-size:.84rem;color:var(--muted);margin-top:14px}
+.ap-foot a{color:var(--blue);text-decoration:underline}
+.ap-done{outline:0}
+.ap-done h3{font-size:1.2rem;margin-bottom:8px}
+.ap-done b{overflow-wrap:anywhere}
+@media (max-width:860px){.ap{padding:24px 20px;border-radius:16px}.ap-say{gap:16px;margin-bottom:20px}.ap-say img{width:68px;height:68px}.ap-say>div{padding:13px 14px}.ap-say h2{font-size:1.02rem}.ap-done h3{font-size:1.05rem}.ap-form label small{display:block;margin-left:0}}

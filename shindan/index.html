@@ -51,7 +51,7 @@
       <p class="crumb"><a href="../">トップ</a> / AI指名調査</p>
       <p class="eyebrow" style="margin-bottom:14px;font-family:var(--jp);letter-spacing:.04em;text-transform:none;font-size:.9rem">無料レポート「AI指名調査」</p>
       <h1>AIに聞くと、御社は<br><em>何番目に出てきますか。</em></h1>
-      <p class="lead">お客様からの評判と、AIの答えに出る順番は別物です。実績や口コミがあっても、AIの答えには別の会社が先に出ることがあります。「AI指名調査」は、AIが薦める地元の同業を順に並べ、御社が何番目かを示す無料のレポートです。情報に誤りがないかもあわせてお伝えします。必要なのは会社名と公式サイトのURLだけで、相談の予約は要りません。</p>
+      <p class="lead">お客様からの評判と、AIの答えに出る順番は別物です。実績や口コミがあっても、AIの答えには別の会社が先に出ることがあります。「AI指名調査」は、AIが薦める地元の同業を順に並べ、御社が何番目かを示す無料のレポートです。情報に誤りがないかもあわせてお伝えします。必要なのはお店や会社の名前と、メールアドレスだけです。ウェブサイトがなく、SNSだけの方も申し込めます。</p>
       <div class="btns"><a class="btn" href="#apply">無料でAI指名調査を申し込む</a></div>
     </div>
     <div class="ui-wrap">
@@ -132,7 +132,7 @@
   <div class="inner">
     <div class="sec-head"><h2>進め方</h2></div>
     <div class="steps">
-      <div class="step"><p class="n">ステップ1</p><div class="bar"><i></i><i></i><i></i><i></i></div><h3>申し込み</h3><p>このページの申し込みフォームから、会社名と公式サイトのURL、レポートの送り先をお送りください。</p></div>
+      <div class="step"><p class="n">ステップ1</p><div class="bar"><i></i><i></i><i></i><i></i></div><h3>申し込み</h3><p>このページのフォームから、お店や会社の名前とメールアドレスをお送りください。</p></div>
       <div class="step"><p class="n">ステップ2</p><div class="bar"><i></i><i></i><i></i><i></i></div><h3>調査</h3><p>ルカミーがAIに質問し、答えと参考にされたサイトを記録して、競合と並べます。</p></div>
       <div class="step"><p class="n">ステップ3</p><div class="bar"><i></i><i></i><i></i><i></i></div><h3>レポートの送付</h3><p>結果をPDFのレポートにまとめ、申し込みから3営業日以内にメールでお送りします。</p></div>
       <div class="step"><p class="n">ステップ4</p><div class="bar"><i></i><i></i><i></i><i></i></div><h3>その先の相談</h3><p>順番の理由と直し方を知りたい場合は、ご連絡ください。レポートだけで終えても構いません。</p></div>
@@ -147,9 +147,36 @@
 </section>
 <section class="sec soft" id="apply">
   <div class="inner narrow">
-    <div class="sec-head"><h2>AI指名調査の申し込み</h2><p>会社名と公式サイトのURL、レポートの送り先（ご担当者名とメールアドレス）をお書きください。相談の予約は要りません。</p></div>
-    <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSdN3aeMYtruGfywbPzQI4_sOJN9uBOgDT2qtA6ivV_3LQb_bQ/viewform?embedded=true" title="AI指名調査 申し込みフォーム" loading="lazy">読み込んでいます…</iframe>
-    <p class="note">フォームが表示されない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdN3aeMYtruGfywbPzQI4_sOJN9uBOgDT2qtA6ivV_3LQb_bQ/viewform" rel="noopener">こちらから開いてください</a>。</p>
+    <p class="label">AI指名調査の申し込み</p>
+    <div class="ap" id="ap">
+      <div class="ap-say">
+        <img src="../assets/owl.webp" width="240" height="240" alt="">
+        <div><h2>お名前をどうぞ。<br>あとは調べておきます。</h2></div>
+      </div>
+      <form class="ap-form" id="ap-form" method="post" target="ap-sink" action="https://docs.google.com/forms/d/e/1FAIpQLSdN3aeMYtruGfywbPzQI4_sOJN9uBOgDT2qtA6ivV_3LQb_bQ/formResponse">
+        <label for="ap-name">お店や会社の名前</label>
+        <input id="ap-name" name="entry.1190019699" type="text" autocomplete="organization" placeholder="例：〇〇食堂（〇〇市）" required aria-describedby="ap-name-e">
+        <p class="ap-err" id="ap-name-e" hidden>お店や会社の名前を入れてください。</p>
+        <label for="ap-mail">レポートを受け取るメールアドレス</label>
+        <input id="ap-mail" name="entry.120212610" type="email" autocomplete="email" placeholder="例：name@example.co.jp" required aria-describedby="ap-mail-e">
+        <p class="ap-err" id="ap-mail-e" hidden>メールアドレスを「name@example.co.jp」のような形で入れてください。</p>
+        <label for="ap-url">サイトのURLか、SNSのアカウント<small>なければ空欄で大丈夫です</small></label>
+        <input id="ap-url" name="entry.29766865" type="text" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="例：example.co.jp、@example" aria-describedby="ap-url-h">
+        <p class="ap-hint" id="ap-url-h">ウェブサイトがなく、InstagramなどのSNSだけの方も申し込めます。</p>
+        <label for="ap-more">知りたい地域やサービス<small>書かなくても大丈夫です</small></label>
+        <textarea id="ap-more" name="entry.727871796" rows="2" placeholder="例：〇〇駅の近くの居酒屋。A店と比べてほしい"></textarea>
+        <input type="hidden" name="entry.1717721172" value="（サイトのフォームから申し込み）">
+        <button class="btn" type="submit">無料で調べてもらう</button>
+        <p class="ap-foot">3営業日以内に、PDFのレポートをメールでお送りします。電話番号は聞きません。いただいた情報の扱いは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p>
+      </form>
+      <div class="ap-done" id="ap-done" tabindex="-1" hidden>
+        <h3>お申し込みありがとうございます。</h3>
+        <p><b id="ap-to"></b> に、3営業日以内にレポートをお送りします。</p>
+        <p class="ap-foot">届かない場合は、<a href="mailto:info@lukamee.com">info@lukamee.com</a> までご連絡ください。</p>
+      </div>
+      <iframe name="ap-sink" title="送信用" hidden></iframe>
+    </div>
+    <p class="note">うまく送れない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdN3aeMYtruGfywbPzQI4_sOJN9uBOgDT2qtA6ivV_3LQb_bQ/viewform" target="_blank" rel="noopener">Googleフォーム</a>からも申し込めます。</p>
     <div class="book">
       <div><h3>先に相談したい場合</h3><p>30分・オンラインの相談を、空いている日時から選んで予約できます。ボタンを押すと、Googleカレンダーの予約ページが開きます。</p></div>
       <a class="btn btn-line" href="https://calendar.app.google/Jed8eBQEDchiGpZY8" target="_blank" rel="noopener">相談の日時を選ぶ</a>
@@ -176,5 +203,6 @@
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script src="../assets/apply.js" defer></script>
 </body>
 </html>
